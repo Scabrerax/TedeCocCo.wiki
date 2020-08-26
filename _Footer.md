@@ -1,3 +1,5 @@
+[REGLAS DEL DIAGRAMA](https://app.lucidchart.com/invitations/accept/b99aa411-f9c6-4daa-9af4-a49da550e884)
+
 [INTERFACE DE PRUEBA](https://andresclm.github.io/form-page/index.html)
 
 [DIAGRAMA DE PRUEBA](https://app.lucidchart.com/invitations/accept/90a77504-9e39-41dc-bb8a-e282a3562dfe)
