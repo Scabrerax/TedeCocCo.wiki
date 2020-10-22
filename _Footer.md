@@ -5,4 +5,4 @@
 [DIAGRAMA DE PRUEBA](https://app.lucidchart.com/invitations/accept/90a77504-9e39-41dc-bb8a-e282a3562dfe)
 * Se plantea desarrollar una plantilla de un formulario la cual servirá como base para este.
 
-[DIAGRAMA PRUEBA FINAL] (https://lucid.app/invitations/accept/1e8dc67d-f50d-4845-ab1c-1cd4d5bd1fa4)
+[DIAGRAMA PRUEBA FINAL](https://lucid.app/invitations/accept/1e8dc67d-f50d-4845-ab1c-1cd4d5bd1fa4)
