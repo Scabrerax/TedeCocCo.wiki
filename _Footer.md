@@ -6,3 +6,5 @@
 * Se plantea desarrollar una plantilla de un formulario la cual servirá como base para este.
 
 [DIAGRAMA PRUEBA FINAL](https://lucid.app/invitations/accept/1e8dc67d-f50d-4845-ab1c-1cd4d5bd1fa4)
+
+[DOCUMENTACIÓN](https://drive.google.com/file/d/1IStL-52NpqQpgXjgch5GTIlVop5yEtc4/view?usp=sharing)
